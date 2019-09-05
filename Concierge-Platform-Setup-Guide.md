@@ -6,7 +6,7 @@ Look for an email from no-reply@getshortcut.co, which contains your Production a
 
 Enter our fake credit card to continue: 4242-4242-4242-4242 (with any expiration date and ZIP). Use "79 Madison Ave, NYC" as an address for test bookings. 
 
-`Developers: You may view your Dev API Key on the Developer Resources page.`
+`Developers: You may view your Dev API Key on the [Developer Resources](https://dev.shortcutpros.com/#/developers) page.`
 
 ## 3) Log into the production Shortcut Portal
 The [Shortcut Portal](https://www.shortcutpros.com) is the live production environment, where you can view Pros and book appointments for your clientele. Enter credit card info here, verified by Stripe. This card will be charged for all appointments booked using this portal, or with your API Key. You may also track upcoming and past appointments from the Schedule. 
