@@ -1,5 +1,5 @@
 ## 1) Get an API Key
-Contact our CEO [John Meurer](mailto:john@getshortcut.co) to get an API Key and login credentials.
+Contact the [Shortcut team](mailto:john@getshortcut.co) to get an API Key and login credentials.
 
 ## 2) Test book an appointment in our Sandbox
 Look for an email from no-reply@getshortcut.co, which contains your Production and Development credentials. Open the [Shortcut Dev Portal](https://dev.shortcutpros.com) with your new Dev credentials. This is a Sandbox environment, meaning you can use this as training grounds for your staff without paying or notifying any real service providers. 
