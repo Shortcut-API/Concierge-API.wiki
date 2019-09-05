@@ -2,7 +2,7 @@
 Contact our CEO [John Meurer](mailto:john@getshortcut.co) to get an API Key and login credentials.
 
 ## 2) Test book an appointment in our Sandbox
-Look for an email from no-reply@getshortcut.co, which contains your Production and Development credentials. Open the [Shortcut Dev Portal](https://dev.shortcutpros.com) with your new Dev credentials. This is a Sandbox environment, meaning you can use this as training grounds for your staff without paying or notifying any real service providers. Enter our fake credit card to continue: 4242-4242-4242-4242 (with any expiration date and ZIP). Use "79 Madison Ave, NYC" for test bookings. 
+Look for an email from no-reply@getshortcut.co, which contains your Production and Development credentials. Open the [Shortcut Dev Portal](https://dev.shortcutpros.com) with your new Dev credentials. This is a Sandbox environment, meaning you can use this as training grounds for your staff without paying or notifying any real service providers. Enter our fake credit card to continue: 4242-4242-4242-4242 (with any expiration date and ZIP). Use "79 Madison Ave, NYC" as an address for test bookings. 
 `Developers: You may view your Dev API Key on the Developer Resources page.`
 
 ## 3) Log into the production Shortcut Portal
