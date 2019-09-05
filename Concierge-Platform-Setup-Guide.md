@@ -16,5 +16,5 @@ The [Shortcut Portal](https://www.shortcutpros.com) is the live production envir
 ## 4) Log into the Shortcut app
 The main Shortcut app is an important resource. All managers should use your account credentials to log into the Shortcut app, where they will receive important notifications and Live Chat Support. Upcoming appointment details are visible in this app as well.
 
-## 5) Create an application
+## 5) Use your own application
 Your developers may now integrate Shortcut into your tech stack. Avoid sharing your API Key, as this is matched to your default credit card on file. Use [api-dev.shortcutpros.com](https://api-dev.shortcutpros.com) with your Dev API Key, and [api.shortcutpros.com](https://api.shortcutpros.com) for your live Prod API Key. Please view our [Concierge API Docs](https://github.com/Shortcut-API/Concierge-API) and reach out to [John](mailto:john@getshortcut.co) if you have any questions.
