@@ -10,5 +10,5 @@ All payments are charged to the default credit card on file for your account. [C
 ## Fees
 Shortcut charges a 7% convenience fee on all appointments, which helps us keep our service online.
 
-## Comments and Suggestions
-Please chat with us [in the app](https://shortcut.app.link) to provide feedback. We are open to any and all feature requests, and always improving!
+## Need help?
+Please chat with us [in the app](https://shortcut.app.link) to provide feedback or chat with our staff. Available 8am - 8pm ET. We are open to any and all comments, and always improving our platform.
